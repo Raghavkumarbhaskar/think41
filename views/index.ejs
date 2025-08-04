@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSV Upload</title>
+</head>
+<body>
+  <h1>Upload a CSV File</h1>
+  <form action="/upload" method="POST" enctype="multipart/form-data">
+    <label>Select Table:
+      <select name="table">
+        <option value="distribution_centers">Distribution Centers</option>
+        <option value="inventory_items">Inventory Items</option>
+        <option value="order_items">Order Items</option>
+        <option value="orders">Orders</option>
+        <option value="products">Products</option>
+        <option value="users">Users</option>
+      </select>
+    </label><br><br>
+    <input type="file" name="csvfile" accept=".csv" required>
+    <button type="submit">Upload CSV</button>
+  </form>
+</body>
+</html>
